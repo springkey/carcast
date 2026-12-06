@@ -2,7 +2,7 @@
 
 把安卓手机的整块屏幕，实时投到理想 L8 车机浏览器里。手机装一个投屏 App，车机浏览器打开一个局域网地址就能看——不装车机应用、不联网、不经服务器。
 
-- 应用名：车映投屏（英文系统显示 `CarCast`）　工程名：CarCast　包名：`com.carcast.gw`
+- 应用名：车映投屏（英文系统显示 `CarCast`）
 - 当前版本：**v1.10.2 / versionCode 202**（已出正式签名包）
 - SDK：minSdk 26 / targetSdk 34
 - 形态：手机端原生 MediaProjection 采集 → 手机起本机 https 服务（MJPEG）→ 车机浏览器打开内置接收页
