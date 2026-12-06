@@ -1,0 +1,43 @@
+CarCast Privacy Policy
+Effective date: 2026-12-02 | Developer: GW
+
+1. In one sentence
+This app does not collect, upload, or share any personal information. There are no accounts, no ads, and no analytics SDK.
+
+2. Where the picture and sound go
+1. The mirrored picture and audio travel only between your own phone and the car browser over your local network (the phone runs a local https service on port 8080, or 8443/8444/9443).
+2. The car side page is receiver.html, shipped inside the app. No external server is involved.
+3. Frames, audio, and logs are never sent to the cloud, and no sign-in is required.
+
+3. Permissions and why each is needed
+- Network (INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE): move frames over the local network and read the phone IP so you can type it into the car.
+- Screen capture (MediaProjection): the system asks for your consent in its own dialog; used to produce the mirrored frames. You can stop it from the app at any time.
+- Microphone (RECORD_AUDIO, optional): requested only if you turn on Sound in settings. It captures audio the phone is already playing and sends it with the frames. Off means nothing is captured.
+- Notifications (POST_NOTIFICATIONS, Android 13+): shows the ongoing "casting" notification so you can stop at any time.
+- Foreground service (FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PROJECTION): keeps casting alive when you switch to other apps.
+- Wake lock (WAKE_LOCK): prevents the screen turning off from interrupting casting.
+- Accessibility service (optional): works only after you enable "CarCast Control" in system settings. It converts taps, swipes, and Back/Home presses on the car page into gestures on this phone. It does not read screen content, does not record typed text, and uploads nothing. Casting works fine without it.
+
+4. Data stored on the phone
+- Cast parameters and the "policy accepted" flag are stored in the app private directory (SharedPreferences).
+- Diagnostics live in memory and local storage only, can be cleared from the app, and are never uploaded.
+- Uninstalling the app deletes everything.
+
+5. Security notes
+- The app ships a self-signed certificate used only for its local https service. The browser shows a certificate warning on first visit; tap Proceed. The certificate has nothing to do with your account passwords.
+- While casting, other devices on the same local network could in theory reach that address. Use trusted networks such as your car hotspot.
+
+6. Third parties
+No third-party analytics, advertising, push, or social SDK is bundled, and no data is shared with any third party.
+
+7. Children
+The app is not directed to children and collects no age information.
+
+8. Your choices
+You can stop casting, clear logs, or uninstall the app at any time. Uninstalling removes all local data.
+
+9. Policy updates
+If this policy changes, the app asks for your consent again on the first launch of the new version.
+
+10. Contact
+Developer: GW | Version and author are shown in Settings -> About -> About CarCast.

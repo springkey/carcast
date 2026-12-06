@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ctrl_desc">允许车机网页点击、滑动并输入文字来操作这台手机。只在你在车机上开启「控制」时生效，不读取屏幕内容。</string>
+    <string name="app_name">车映投屏</string>
+    <string name="ctrl_label">车映投屏 控制</string>
+</resources>

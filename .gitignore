@@ -1,0 +1,14 @@
+build/
+b3/
+b4/
+b5/
+out/
+node_modules/
+*.zip
+*.class
+*.dex
+*.jks
+*.keystore
+*.p12
+keystore.properties
+*.log

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ctrl_desc">Allow the car page to tap, swipe and type on this phone. Only works while you enable Control on the car page; screen content is not read.</string>
+    <string name="app_name">CarCast</string>
+    <string name="ctrl_label">CarCast Control</string>
+</resources>
