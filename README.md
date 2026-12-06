@@ -24,8 +24,12 @@
 ```
 .
 ├── android/              Android 工程（无 Gradle）：src 源码、res 资源、assets 接收页与隐私文本
+├── apk/                  已签名的安装包
 ├── scripts/              构建与打包脚本
 ├── test/                 接收页与显示行为的自动化验证脚本
+├── push.sh               一键推送到 GitHub 的脚本
+├── LICENSE               GPL-3.0
+├── .gitignore            屏蔽构建产物与签名密钥
 └── README.md
 ```
 
