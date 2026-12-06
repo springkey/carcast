@@ -29,7 +29,6 @@
 ├── test/                 接收页与显示行为的自动化验证脚本
 ├── push.sh               一键推送到 GitHub 的脚本
 ├── LICENSE               GPL-3.0
-├── .gitignore            屏蔽构建产物与签名密钥
 └── README.md
 ```
 
